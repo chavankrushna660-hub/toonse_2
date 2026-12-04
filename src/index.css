@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-desk: #EDE7DB;
+  --color-desk-deep: #E2DACB;
+  --color-panel: #FAF7F0;
+  --color-panel-alt: #F3EEE3;
+  --color-paper: #FFFFFF;
+  --color-ink: #1F1D1A;
+  --color-ink-muted: #5C564C;
+  --color-ink-subtle: #8A8275;
+  --color-line: #D8D0C0;
+  --color-line-strong: #C5BBA7;
+  --color-vermilion: #C84B31;
+  --color-vermilion-hover: #AE3D26;
+  --color-blueprint: #2D5B88;
+  --color-cel-green: #2B7A57;
+  --color-amber-key: #C47F17;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    background-color: var(--color-desk);
+    color: var(--color-ink);
+  }
+
+  button:not(:disabled),
+  select:not(:disabled),
+  input[type="range"]:not(:disabled),
+  input[type="checkbox"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-vermilion);
+    outline-offset: 1px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tactile warm lightbox scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EFEAE0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C9BFAE;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B0A592;
+}
+
+/* Subtle drafting paper checkerboard for transparent regions */
+.canvas-checker {
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(45deg, #f3efe6 25%, transparent 25%),
+    linear-gradient(-45deg, #f3efe6 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #f3efe6 75%),
+    linear-gradient(-45deg, transparent 75%, #f3efe6 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0px;
+}
+
+/* Warm daylight lightbox desk subtle wood-grain tint */
+.lightbox-desk-bg {
+  background-color: #E7DFD1;
+  background-image:
+    radial-gradient(circle at 50% 45%, rgba(255, 252, 245, 0.72) 0%, rgba(231, 223, 209, 0.35) 55%, rgba(212, 201, 182, 0.45) 100%);
+}

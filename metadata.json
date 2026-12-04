@@ -1,0 +1,6 @@
+{
+  "name": "CelDesk",
+  "description": "Traditional warm daylight 2D frame-by-frame animation studio with multi-layer cel timeline, pro drawing tools, keyframed mesh/liquify deformation, 2D bone rigging, Bezier curve interpolation, and real MP4/WebM video export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
